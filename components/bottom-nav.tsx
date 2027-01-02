@@ -33,6 +33,7 @@ export default function BottomNav() {
             key={href}
             href={href}
             className={`nav-link ${isActive ? "active" : ""}`}
+            aria-current={isActive ? "page" : undefined}
           >
             <Icon size={19} strokeWidth={2.1} />
             <span>{label}</span>
